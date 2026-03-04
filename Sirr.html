@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>FOR MY SIRRR</title>
+<style>
+body{
+background: linear-gradient(to right, #e3f2fd, #f8f9fa);
+font-family:serif;
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+.card{
+background:lightyellow;
+width:500px;
+padding:40px;
+border-radius:20px;
+box-shadow:0px 10px 30px rgba(0,0,0,0.15);
+text-align:center;
+border: 3px dotted #003366;
+}
+h1{
+color:black;
+font-size:40px;
+}
+h2{
+color:red;
+font-family:Georgia;
+}
+button{
+padding:10px 20px;
+font-size:16px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+background-color:white;
+}
+button:hover{
+background-color:pink;
+}
+#sirmessage{
+display:none;
+margin-top:20px;
+background-color:peachpuff;
+color:blue;
+padding:20px;
+border-radius:15px;
+font-size:20px;
+width:320px;
+margin-left:auto;
+margin-right:auto;
+box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>Dear Krishnendu Sir</h1>
+<p>Your big day is coming.Don't take too much stress.you've got this sir.Just remember one thing"JETA HOI BHALOR JONNO HOI".</p>
+<h2><strong>So don't behave like Manami behave like Krishnendu Sir.Hehe!!😁😁!!...</strong></h2>
+<button onclick="showMessage()">Click Thisssss</button>
+<div id="sirmessage">
+<Strong>BEST OF LUCK SIR!👍🏻🥳</strong>
+</div>
+</div>
+<script>
+function showMessage(){
+document.getElementById("sirmessage").style.display="block";
+}
+</script>
+</body>
+
+</html>
